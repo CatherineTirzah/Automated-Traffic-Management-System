@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-03-16 17:11:14 by Eclipse SUMO netedit Version 1.22.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- Detectors -->
+    <laneAreaDetector id="Node1_2_EB_0" lane="Node1_2_EB_0" pos="66.44" length="10.00" period="300.00" file="e2_7.xml"/>
+    <laneAreaDetector id="Node1_2_EB_1" lane="Node1_2_EB_1" pos="66.31" length="10.00" period="300.00" file="e2_0.xml"/>
+    <laneAreaDetector id="Node1_2_EB_2" lane="Node1_2_EB_2" pos="67.31" length="10.00" period="300.00" file="e2_1.xml"/>
+    <laneAreaDetector id="Node2_7_SB_0" lane="Node2_7_SB_0" pos="33.99" length="10.00" period="300.00" file="e2_2.xml"/>
+    <laneAreaDetector id="Node2_7_SB_1" lane="Node2_7_SB_1" pos="35.12" length="10.00" period="300.00" file="e2_3.xml"/>
+    <laneAreaDetector id="Node2_7_SB_2" lane="Node2_7_SB_2" pos="35.11" length="10.00" period="300.00" file="e2_4.xml"/>
+
+    <!-- Node1-2 Eastbound detectors -->
+    <inductionLoop id="Node1_2_EB_0" lane="lane_0" pos="50" freq="1"/>
+    <inductionLoop id="Node1_2_EB_1" lane="lane_1" pos="50" freq="1"/>
+    <inductionLoop id="Node1_2_EB_2" lane="lane_2" pos="50" freq="1"/>
+
+    <!-- Node2-7 Southbound detectors -->
+    <inductionLoop id="Node2_7_SB_0" lane="lane_0" pos="50" freq="1"/>
+    <inductionLoop id="Node2_7_SB_1" lane="lane_1" pos="50" freq="1"/>
+    <inductionLoop id="Node2_7_SB_2" lane="lane_2" pos="50" freq="1"/>
+</additional>

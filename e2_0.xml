@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-09-21 13:00:51 by Eclipse SUMO GUI Version 1.24.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="D:\CCP 2025 5th sem\TRAFFIC MANAGEMENT SYS\traffic_simulator-main\traffic_simulator-main\RL.net.xml"/>
+        <route-files value="D:\CCP 2025 5th sem\TRAFFIC MANAGEMENT SYS\traffic_simulator-main\traffic_simulator-main\RL.rou.xml"/>
+        <additional-files value="D:\CCP 2025 5th sem\TRAFFIC MANAGEMENT SYS\traffic_simulator-main\traffic_simulator-main\RL.add.xml"/>
+    </input>
+
+    <time>
+        <s-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+</detector>
+-port value="55991"/>
+    </traci_server>
+
+    <gui_only>
+        <delay value="1000"/>
+    </gui_only>
+
+</sumoConfiguration>
